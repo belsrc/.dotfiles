@@ -1,6 +1,9 @@
 {
   "enableInstallTelemetry": false,
+  "quietStartup": "header",
   "theme": "dark",
+  "hideThinkingBlock": false,
+  "defaultThinkingLevel": "medium",
   "packages": [
     "npm:pi-provider-litellm",
     "npm:@tintinweb/pi-tasks",
@@ -8,15 +11,11 @@
     "npm:@m4ss/pi-web-fetch",
     "npm:@gotgenes/pi-permission-system",
     "npm:@m4ss/pi-llms-txt",
-    "npm:pi-lens",
     "npm:pi-claude-style-tools",
     "npm:@narumitw/pi-statusline",
     "npm:@firstpick/pi-extension-tools",
     "npm:pi-verbosity-control",
-    "https://github.com/cathrynlavery/diagram-design"
-  ],
-  "defaultProvider": "litellm",
-  "defaultModel": "gpt-5.4",
-  "defaultThinkingLevel": "high",
-  "lastChangelogVersion": "0.85.1"
+    "https://github.com/cathrynlavery/diagram-design",
+    "npm:@lmnr-ai/pi-extension"
+  ]
 }
